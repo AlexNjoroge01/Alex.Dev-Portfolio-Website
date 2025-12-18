@@ -7,8 +7,8 @@ export const ABOUT_TEXT = `I am a software developer creating efficient and user
 
 export const EXPERIENCES: Experience[] = [
   {
-    year: "Feb 2025 - Current",
-    role: "Frontend Developer",
+    year: "Feb 2025 - December  31st 2025",
+    role: "Frontend Engineer",
     company: "E&M Technology House - Tatu City",
     description: `Designs and develops dynamic, responsive web applications in finance and banking. Implements modern UI/UX best practices, optimizes application performance, and integrates APIs for seamless functionality. Collaborates with backend engineers and stakeholders to deliver scalable, secure, and efficient solutions.`,
     technologies: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Redux", "REST API"]
@@ -16,27 +16,28 @@ export const EXPERIENCES: Experience[] = [
   
   {
     year: "Jan 2024 - Dec 2024",
-    role: "Web Developer",
+    role: "Frontend Engineer",
     company: "Technology Associates Limited",
     description: `Designed and maintained the official website for the company. Made regular updates, including adding blogs, images, and content. Managed domains and hosting plans.`,
     technologies: ["HTML", "CSS", "React", "Javascript", "SEO"]
   },
-  {
-    year: "July 2023 - Nov 2023",
-    role: "Frontend Developer",
-    company: "Client Contract",
-    description: `Lead a two man team to design and develop a modern responsive dashboard web app using React, Next.js, Tailwind CSS, and Shadcn for a client in the logistics industry. Developed a central system to manage resources, salaries, trucks, rent, and truck maintenance.`,
-    technologies: ["React", "Next.js", "Tailwind CSS", "shadcn", "JavaScript"]
-  },
-  {
-    year: "Jun 2024 - Aug 2024",
-    role: "Apprentice Backend Developer (Contract)",
+    {
+    year: "Jun 2023 - Aug 2023",
+    role: "Frontend and Apprentice Backend Developer (Contract)",
     company: "Pyraus Group (Remote)",
     description: `Contributed to the development of the company’s software using Elixir and the Phoenix framework. Designed, created, and managed relational databases for various application features.`,
     technologies: ["Elixir", "Phoenix", "PostgreSQL", "Git", "Agile Development"]
   },
   {
-    year: "Jul 2022 - Sep 2022",
+    year: "July 2022 - Nov 2022",
+    role: "Frontend Developer",
+    company: "Client Contract",
+    description: `Lead a two man team to design and develop a modern responsive dashboard web app using React, Next.js, Tailwind CSS, and Shadcn for a client in the logistics industry. Developed a central system to manage resources, salaries, trucks, rent, and truck maintenance.`,
+    technologies: ["React", "Next.js", "Tailwind CSS", "shadcn", "JavaScript"]
+  },
+
+  {
+    year: "Jul 2021 - Feb 2022",
     role: "IT Assistant / License Officer (Intern)",
     company: "Nakuru County Government",
     description: `Processed license applications and ensured network uptime for office operations. Performed routine maintenance on office computers and provided technical support.`,
@@ -47,7 +48,7 @@ export const EXPERIENCES: Experience[] = [
 export const PROJECTS: Project[] = [
   {
     title: "E&M Tech Hub Landing Page",
-    image: "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&q=80&w=1600",
+    image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=1600",
     description: "Tailored landing page for E&M Tech Hub featuring their comprehensive services, innovative products, and core mission.",
     technologies: ["HTML", "React", "Nextjs", "Tailwind CSS"],
     link: "https://em-tech-house.vercel.app/"
@@ -69,17 +70,17 @@ export const PROJECTS: Project[] = [
   
   {
   title: "Miro - Real-Time Messaging App",
-  image: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&q=80&w=1600",
+  image: "https://images.unsplash.com/photo-1516235328748-f58ef03d0aad?auto=format&fit=crop&q=80&w=1600",
   description: "Miro is a sleek real-time messaging app built with Flutter and Firebase, designed for seamless communication across devices. It allows users to post, view, and share messages instantly with cloud synchronization powered by Firebase Storage and Firebase Auth. Built with scalability and responsiveness in mind, Miro delivers a smooth chat experience with secure user authentication, media uploads, and real-time updates.",
   technologies: ["Flutter", "Firebase", "Firebase Auth", "Firebase Storage"],
   link: "https://github.com/TwinCity-1/MIRO-Social-App"
 },
   {
-    title: "Ivy-Link School Management System",
-    image: "https://images.unsplash.com/photo-1523050335392-9bef867a4931?auto=format&fit=crop&q=80&w=1600",
-    description: "IvyLink is a first-rate school management system designed for elite international schools. It streamlines administration, student enrollment, performance tracking, and educator-parent communication.",
+    title: "Internet Banking System",
+    image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&q=80&w=1600",
+    description: "This is an enterprise-grade Internet Banking solution for a Nairobi based corporate bank, focused on delivering a secure, reliable, and user-friendly digital banking experience. The platform supports core banking functionality such as authentication, account access, transaction visibility, and administrative operations, built on a modern full-stack architecture with strong emphasis on server-side security, access control, and data integrity.",
     technologies: ["Next.js", "Shadcn", "React", "Tailwind", "Node.js"],
-    link: "https://school-management-system-mu-ten.vercel.app/"
+    link: "https://github.com/TwinCity-1/Internet-Banking-Frontend/"
   },
   {
     title: "Torque Labs Admin Dashboard",
@@ -90,7 +91,7 @@ export const PROJECTS: Project[] = [
   },
   {
     title: "Financial Admin Dashboard",
-    image: "https://images.unsplash.com/photo-1551288049-bbbda536639a?auto=format&fit=crop&q=80&w=1600",
+    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=1600",
     description: "A financial SaaS product dashboard where admins can visualize transactions, cash balances, and user analytics with Recharts for clear data visualization.",
     technologies: ["Nextjs", "React", "TailwindCSS", "Recharts"],
     link: "https://financial-admin-dashboard-hmjp.vercel.app/"

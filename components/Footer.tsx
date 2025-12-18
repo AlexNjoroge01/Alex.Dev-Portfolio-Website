@@ -61,7 +61,7 @@ const Footer: React.FC = () => {
       
       <div className="mt-48 pt-16 border-t border-black/20 flex flex-col md:flex-row justify-between items-center gap-10">
         <div className="text-[10px] font-black uppercase tracking-[0.5em] text-black">
-          © 2024 Alex Njoroge — Frontend Engineer
+          © 2026 Alex Njoroge — Frontend Engineer
         </div>
         <div className="text-[10px] font-black uppercase tracking-[0.5em] text-white">
           Engineering Performance, Problem Solving & Impact
