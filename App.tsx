@@ -61,7 +61,7 @@ const App: React.FC = () => {
             </div>
             <div className="col-span-12 lg:col-span-10">
                 <h2 className="text-7xl md:text-9xl font-black uppercase tracking-tighter leading-[0.8] text-zinc-900">
-                  Projects <br/>
+                  Curated <br/>
                   <span 
                     className="!opacity-100 block" 
                     style={{ 
@@ -69,7 +69,7 @@ const App: React.FC = () => {
                       color: 'transparent' 
                     }}
                   >
-                    Curated.
+                    Projects.
                   </span>
                 </h2>
             </div>
