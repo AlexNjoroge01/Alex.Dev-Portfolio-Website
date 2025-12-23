@@ -51,16 +51,7 @@ const About: React.FC = () => {
                 </li>
                 <li className="flex items-center gap-4 group transition-transform hover:translate-x-2">
                   <span className="w-2 h-2 bg-white rotate-45"></span> React
-                </li>
-                <li className="flex items-center gap-4 group transition-transform hover:translate-x-2">
-                  <span className="w-2 h-2 bg-white rotate-45"></span> Elixir
-                </li>
-                <li className="flex items-center gap-4 group transition-transform hover:translate-x-2">
-                  <span className="w-2 h-2 bg-white rotate-45"></span> PostgreSQL
-                </li>
-                <li className="flex items-center gap-4 group transition-transform hover:translate-x-2">
-                  <span className="w-2 h-2 bg-white rotate-45"></span> Shadcn UI
-                </li>
+                </li>                 
                 <li className="flex items-center gap-4 group transition-transform hover:translate-x-2">
                   <span className="w-2 h-2 bg-white rotate-45"></span> TypeScript
                 </li>

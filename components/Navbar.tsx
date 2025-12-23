@@ -33,7 +33,7 @@ const Navbar: React.FC = () => {
             onClick={(e) => handleScroll(e, '#home')}
             className="text-3xl font-black uppercase tracking-tighter text-[#ff4d00] hover:scale-110 transition-transform duration-500 inline-block"
           >
-            Alex.
+            AN.
           </a>
         </div>
         
