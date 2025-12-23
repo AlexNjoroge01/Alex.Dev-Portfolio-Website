@@ -1,4 +1,3 @@
-
 import React, { useRef } from 'react';
 import { Project } from '../types';
 import { motion, useScroll, useTransform } from 'framer-motion';
@@ -54,9 +53,16 @@ const ProjectCard: React.FC<Props> = ({ project, index }) => {
                </div>
             </div>
           </a>
+
+          {/* DESCRIPTION MOVED BELOW THE IMAGE */}
+          <div className="mt-12 px-4 md:px-8 xl:px-12">
+            <p className="text-base md:text-lg text-zinc-500 font-light leading-relaxed italic border-l-2 border-zinc-100 pl-6 group-hover:border-[#ff4d00]/30 transition-colors">
+              {project.description}
+            </p>
+          </div>
         </div>
 
-        {/* TEXT CONTENT SECTION - Refined typography and better padding */}
+        {/* TEXT CONTENT SECTION - Title + Technologies only */}
         <div className={`col-span-12 lg:col-span-3 mt-12 lg:mt-0 px-4 md:px-8 xl:px-12 ${!isEven ? 'lg:order-1' : ''}`}>
           <div className="space-y-8">
             <div className="flex items-center gap-4">
@@ -71,17 +77,14 @@ const ProjectCard: React.FC<Props> = ({ project, index }) => {
               
               <div className="flex flex-wrap gap-x-2 gap-y-1">
                 {project.technologies.map(tech => (
-                  <span key={tech} className="text-[8px] font-black uppercase tracking-[0.2em] text-zinc-400">
+                  <span key={tech} className="text-xs font-black uppercase tracking-[0.2em] text-zinc-400">
                     {tech} <span className="text-zinc-200 ml-1">/</span>
                   </span>
                 ))}
               </div>
             </div>
 
-            <p className="text-base md:text-lg text-zinc-500 font-light leading-relaxed italic border-l-2 border-zinc-100 pl-6 group-hover:border-[#ff4d00]/30 transition-colors">
-              {project.description}
-            </p>
-            
+            {/* Launch Live link stays with title/technologies */}
             <div className="pt-6">
               <a 
                 href={project.link} 

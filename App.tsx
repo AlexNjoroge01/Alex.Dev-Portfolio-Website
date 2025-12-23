@@ -1,4 +1,3 @@
-
 import React, { useEffect } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
@@ -16,62 +15,71 @@ gsap.registerPlugin(ScrollTrigger);
 const App: React.FC = () => {
   useEffect(() => {
     window.scrollTo(0, 0);
-    
-    window.addEventListener('load', () => {
-      ScrollTrigger.refresh();
-    });
 
-    const sections = document.querySelectorAll('section');
-    sections.forEach((section) => {
-      if (section.id === 'home') return;
-      
-      gsap.fromTo(section, 
+    // Store the exact handler so we can remove it later
+    const handleLoad = () => {
+      ScrollTrigger.refresh();
+    };
+
+    window.addEventListener('load', handleLoad);
+
+    // Targeted heading animations for Experience and Contact only
+    const experienceHeading = document.querySelector('#experience > .swiss-grid.mb-32');
+    const contactHeading = document.querySelector('#contact > .swiss-grid');
+
+    [experienceHeading, contactHeading].forEach((heading) => {
+      if (!heading) return;
+
+      gsap.fromTo(
+        heading,
         { opacity: 0, y: 100 },
-        { 
+        {
+          opacity: 1,
+          y: 0,
+          duration: 1.8,
+          ease: 'expo.out',
           scrollTrigger: {
-            trigger: section,
-            start: "top 90%",
-            toggleActions: "play none none reverse",
+            trigger: heading,
+            start: 'top 85%',
+            toggleActions: 'play none none reverse',
           },
-          opacity: 1, 
-          y: 0, 
-          duration: 1.5, 
-          ease: "expo.out" 
         }
       );
     });
 
+    // Cleanup
     return () => {
-      ScrollTrigger.getAll().forEach(t => t.kill());
+      ScrollTrigger.getAll().forEach((t) => t.kill());
+      window.removeEventListener('load', handleLoad);
     };
   }, []);
 
   return (
     <div className="relative min-h-screen selection:bg-[#ff4d00] selection:text-white bg-[#fcfaf7]">
       <Navbar />
-      
+
       <main>
         <Hero />
         <About />
-        
-        <section id="work" className="py-64 md:py-96 px-8 xl:px-24">
+
+        <section id="work" className="py-32 md:py-48 px-8 xl:px-24">
           <div className="swiss-grid mb-32">
-             <div className="col-span-12 lg:col-span-2">
-                <h2 className="text-[10px] font-black uppercase tracking-[0.5em] text-[#ff4d00]">03 / Portfolio</h2>
+            <div className="col-span-12 lg:col-span-2">
+              <h2 className="text-[10px] font-black uppercase tracking-[0.5em] text-[#ff4d00]">02 / Portfolio</h2>
             </div>
             <div className="col-span-12 lg:col-span-10">
-                <h2 className="text-7xl md:text-9xl font-black uppercase tracking-tighter leading-[0.8] text-zinc-900">
-                  Curated <br/>
-                  <span 
-                    className="!opacity-100 block" 
-                    style={{ 
-                      WebkitTextStroke: '2px #ff4d00', 
-                      color: 'transparent' 
-                    }}
-                  >
-                    Projects.
-                  </span>
-                </h2>
+              <h2 className="text-7xl md:text-9xl font-black uppercase tracking-tighter leading-[0.8] text-zinc-900">
+                Curated <br />
+                <span
+                  className="!opacity-100 block"
+                  style={{
+                    WebkitTextStroke: '2px #ff4d00',
+                    color: 'transparent',
+                  }}
+                >
+                  Projects.
+                </span>
+              </h2>
             </div>
           </div>
 

@@ -5,10 +5,10 @@ import { EXPERIENCES } from '../constants';
 
 const ExperienceSection: React.FC = () => {
   return (
-    <section id="experience" className="py-64 md:py-80 bg-white">
+    <section id="experience" className="py-28 md:py-32 bg-white">
       <div className="swiss-grid mb-32">
         <div className="col-span-12 lg:col-span-2">
-            <h2 className="text-[10px] font-black uppercase tracking-[0.5em] text-[#ff4d00]">02 / Professional</h2>
+            <h2 className="text-[10px] font-black uppercase tracking-[0.5em] text-[#ff4d00]">03 / Professional</h2>
         </div>
         <div className="col-span-12 lg:col-span-10">
             <h2 className="text-7xl md:text-9xl font-black uppercase tracking-tighter leading-[0.8] text-zinc-900">
