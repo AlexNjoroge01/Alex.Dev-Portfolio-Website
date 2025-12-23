@@ -46,6 +46,13 @@ export const EXPERIENCES: Experience[] = [
 ];
 
 export const PROJECTS: Project[] = [
+   {
+    title: "Comprehensive Business Management Platform",
+    image: "https://plus.unsplash.com/premium_photo-1682146923556-45bd37c96264?auto=format&fit=crop&q=80&w=1600",
+    description: "Business Management platform compromising of a front facing e-commerce shop, back office content management system, inventory management, fleet management, and Point of sale.",
+    technologies: ["Typescript", "React", "Nextjs", "Tailwind CSS, tRPC, Prisma, Postgres"],
+    link: "https://dukafiy.com"
+  },
   {
     title: "E&M Tech Hub Landing Page",
     image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=1600",
