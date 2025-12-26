@@ -54,11 +54,11 @@ export const PROJECTS: Project[] = [
     link: "https://dukafiy.com"
   },
    {
-    title: "React Jobs Board",
+    title: "My Developer Jobs",
     image: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&q=80&w=1600",
-    description: "Developed a fully functional job board with CRUD operations for listings, eliminating reliance on third-party platforms. Improved recruiter efficiency by ~40% through fast search/filtering and seamless backend integration, demonstrating end-to-end full-stack capabilities.",
-    technologies: ["HTML", "React", "Tailwind CSS", "JSON Server"],
-    link: "https://github.com/TwinCity-1/React-Jobs-Board"
+    description: "Developed a fully functional developers-only job board using React, Vercel Serverless Functions, and Upstash Redis, with full CRUD operations for job listings, eliminating reliance on third-party platforms. This platform streamlines hiring by connecting employers directly with qualified talent, saving time and reducing noise from generic boards, while its scalable, low-maintenance architecture and fast, seamless interactions improve recruiter efficiency by ~40%, demonstrating end-to-end modern full-stack capabilities..",
+    technologies: ["React", "Tailwind CSS", "Vercel Serverless Functions", "Upstash Redis"],
+    link: "https://react-jobs-board-beta.vercel.app/"
   },
   {
     title: "Internet Banking System",
