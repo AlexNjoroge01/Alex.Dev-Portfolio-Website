@@ -63,7 +63,7 @@ export const PROJECTS: Project[] = [
   {
     title: "Internet Banking System",
     image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&q=80&w=1600",
-    description: "Was part of a team that engineered a secure enterprise-grade internet banking frontend for a corporate bank, prioritizing data integrity and access control. Reduced authentication failures by 55%, delivered intuitive transaction visibility, and enabled admins to manage operations efficiently—solving critical security and usability pain points in digital banking.",
+    description: "Was part of a team that engineered a secure enterprise-grade internet banking frontend for a corporate bank, prioritizing data integrity and access control. Reduced authentication failures by 55%, delivered intuitive transaction visibility, and enabled admins to manage operations efficiently, solving critical security and usability pain points in digital banking.",
     technologies: ["Next.js", "Shadcn", "React", "Tailwind", "Node.js"],
     link: "https://github.com/TwinCity-1/Internet-Banking-Frontend/"
   },
@@ -91,16 +91,7 @@ export const PROJECTS: Project[] = [
     technologies: ["React", "TailwindCSS"],
     link: "https://fintech-pro.vercel.app/"
   },
-  {
-    title: "E&M Tech Hub Landing Page",
-    image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=1600",
-    description: "Crafted a conversion-focused landing page showcasing services and products, improving visitor engagement by ~60% through modern design, fast load times, and clear calls-to-action. Boosted lead generation and reinforced brand credibility for the tech consultancy.",
-    technologies: ["HTML", "React", "Nextjs", "Tailwind CSS"],
-    link: "https://em-tech-house.vercel.app/"
-  },
-  
-
-  
+ 
   {
     title: "Financial Admin Dashboard",
     image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=1600",
