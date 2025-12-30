@@ -61,6 +61,20 @@ export const PROJECTS: Project[] = [
     link: "https://react-jobs-board-beta.vercel.app/"
   },
   {
+  title: "KPLC Token Checker",
+  image: "https://images.unsplash.com/photo-1597502310092-31cdaa35b46d?auto=format&fit=crop&q=80&w=1600",
+  description: "Built a real-world utility web application with Next.js (App Router) that helps Kenyan households and small businesses understand their KPLC prepaid electricity spending. The app allows users to instantly retrieve and visualize token purchase history, clearly showing amounts paid, units received, and transaction details that are often difficult to track or interpret from standard receipts. To handle the unreliable nature of external infrastructure APIs, I implemented retry logic with exponential backoff, enabling the app to automatically recover from transient server failures and fail gracefully when necessary. By turning raw electricity transaction data into clear, exportable insights (PDF reports), this project improves transparency, record-keeping, and trust in everyday infrastructure systems while demonstrating production-grade frontend resilience without relying on a backend or database.",
+  technologies: [
+    "Next.js (App Router)",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+  
+  ],
+  link: "https://kplc-token-checker.vercel.app/"
+},
+
+  {
     title: "Internet Banking System",
     image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&q=80&w=1600",
     description: "Was part of a team that engineered a secure enterprise-grade internet banking frontend for a corporate bank, prioritizing data integrity and access control. Reduced authentication failures by 55%, delivered intuitive transaction visibility, and enabled admins to manage operations efficiently, solving critical security and usability pain points in digital banking.",
