@@ -55,7 +55,7 @@ export const PROJECTS: Project[] = [
 }
 ,
    {
-    title: "Comprehensive Business Management Platform",
+    title: "Business Suite for SMEs",
     image: "https://plus.unsplash.com/premium_photo-1682146923556-45bd37c96264?auto=format&fit=crop&q=80&w=1600",
     description: "Built a full-stack business management suite (e-commerce storefront, CMS, inventory, fleet tracking, and POS) that reduced operational overhead by ~50% for small-to-medium retailers. Enabled real-time stock updates, streamlined order fulfillment, and cut manual reconciliation time from hours to minutes.",
     technologies: ["Typescript", "React", "Nextjs", "Tailwind CSS, tRPC, Prisma, Postgres"],
