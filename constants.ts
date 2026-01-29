@@ -46,6 +46,14 @@ export const EXPERIENCES: Experience[] = [
 ];
 
 export const PROJECTS: Project[] = [
+  {
+  title: "Subscription Monitoring & Financial Visibility App",
+  image: "https://images.unsplash.com/photo-1762330469789-cab18158504f?auto=format&fit=crop&q=80&w=1600",
+  description: "Built a subscription monitoring app that solves the problem of forgotten renewals, surprise charges, and fragmented financial visibility. The app helps busy professionals track all their subscriptions in one place — showing costs, renewal dates, and category-level spending. It eliminates mental overhead, prevents unexpected service interruptions, and exposes silent money leaks. By centralizing recurring expenses, users gain clarity, spot waste, and make confident decisions about what to keep, cut, or consolidate.",
+  technologies: ["Typescript", "React", "Nextjs", "Tailwind CSS", "Prisma", "Postgres"],
+  link: "https://mysubscriptionmonitor.vercel.app/"
+}
+,
    {
     title: "Comprehensive Business Management Platform",
     image: "https://plus.unsplash.com/premium_photo-1682146923556-45bd37c96264?auto=format&fit=crop&q=80&w=1600",
@@ -91,29 +99,8 @@ export const PROJECTS: Project[] = [
 },
 
   
-  {
-    title: "Torque Labs Admin Dashboard",
-    image: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&q=80&w=1600",
-    description: "Designed and built a high-performance admin dashboard for a luxury auto parts retailer using Shadcn components, delivering 45% faster load times and real-time sales/ inventory insights. Empowered managers to make data-driven decisions quickly, reducing stock-out incidents significantly.",
-    technologies: ["Nextjs", "Shadcn", "React", "Tailwind"],
-    link: "https://torque-labs-admin-dashboard.vercel.app/"
-  },
-  {
-    title: "Fintech-Pro",
-    image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&q=80&w=1600",
-    description: "Developed a responsive fintech application that streamlined customer, account, and transaction management. Leveraged React Context for efficient state handling, reduced data fetch latency by ~40%, and provided admins with clear oversight—solving fragmentation issues common in financial operations.",
-    technologies: ["React", "TailwindCSS"],
-    link: "https://fintech-pro.vercel.app/"
-  },
  
-  {
-    title: "Financial Admin Dashboard",
-    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=1600",
-    description: "Built a SaaS financial dashboard with interactive Recharts visualizations, enabling admins to monitor transactions, balances, and user analytics in real time. Reduced reporting time by ~70% and empowered data-driven decisions that improved financial oversight and risk management.",
-    technologies: ["Nextjs", "React", "TailwindCSS", "Recharts"],
-    link: "https://financial-admin-dashboard-hmjp.vercel.app/"
-  },
- 
+
 ];
 
 export const CONTACT: ContactInfo = {
