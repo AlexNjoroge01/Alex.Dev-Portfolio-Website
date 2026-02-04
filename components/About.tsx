@@ -49,12 +49,14 @@ const About: React.FC = () => {
                 <li className="flex items-center gap-4 group transition-transform hover:translate-x-2">
                   <span className="w-2 h-2 bg-white rotate-45"></span> Next.js
                 </li>
-                <li className="flex items-center gap-4 group transition-transform hover:translate-x-2">
-                  <span className="w-2 h-2 bg-white rotate-45"></span> React
-                </li>                 
+                              
                 <li className="flex items-center gap-4 group transition-transform hover:translate-x-2">
                   <span className="w-2 h-2 bg-white rotate-45"></span> TypeScript
                 </li>
+                 <li className="flex items-center gap-4 group transition-transform hover:translate-x-2">
+                  <span className="w-2 h-2 bg-white rotate-45"></span> Node.js
+                </li>
+                
               </ul>
             </motion.div>
           </div>

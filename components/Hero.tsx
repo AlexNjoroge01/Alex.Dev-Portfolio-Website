@@ -102,10 +102,10 @@ const Hero: React.FC = () => {
       <div className="swiss-grid relative z-10">
         <div className="col-span-12">
           <h1 className="text-[14vw] lg:text-[15vw] font-black leading-[0.7] tracking-tighter uppercase text-zinc-900">
-            <div className="hero-line block overflow-hidden py-1">Alex</div>
-            <div className="hero-line block overflow-hidden py-1">Njoroge</div>
-            <div className="hero-line block text-[#ff4d00] overflow-hidden py-1">Frontend</div>
-            <div className="hero-line block text-[#ff4d00] overflow-hidden py-1">Engineer</div>
+            <div className="hero-line block overflow-hidden py-1">Alex. N</div>
+            {/* <div className="hero-line block overflow-hidden py-1">Njoroge</div> */}
+            <div className="hero-line block text-[#ff4d00] overflow-hidden py-2">Software</div>
+            <div className="hero-line block text-[#ff4d00] overflow-hidden py-2"> Engineer</div>
           </h1>
         </div>
         
