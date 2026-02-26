@@ -1,7 +1,7 @@
 
 import { Project, Experience, ContactInfo, WritingPost } from './types';
 
-export const HERO_CONTENT = `I build production ready systems with Typescript, Next.js, React, Nodejs, and Bun — creating solutions that make an impact.`;
+export const HERO_CONTENT = `I build production ready systems with Typescript, Next.js, React, Nodejs, and Bun.`;
 
 export const ABOUT_TEXT = `I build resilient, end-to-end systems that scale under real pressure. `;
 
