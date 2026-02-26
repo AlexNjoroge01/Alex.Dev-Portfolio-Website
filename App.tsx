@@ -60,7 +60,7 @@ const App: React.FC = () => {
 
       <main>
         <Hero />
-        <About />
+        {/* <About /> */}
 
         <section id="work" className="py-32 md:py-48 px-8 xl:px-24">
           <div className="swiss-grid mb-32">
@@ -69,7 +69,7 @@ const App: React.FC = () => {
             </div>
             <div className="col-span-12 lg:col-span-10">
               <h2 className="text-7xl md:text-9xl font-black uppercase tracking-tighter leading-[0.8] text-zinc-900">
-                Curated <br />
+                Published <br />
                 <span
                   className="!opacity-100 block"
                   style={{

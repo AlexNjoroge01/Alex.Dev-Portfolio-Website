@@ -47,9 +47,23 @@ export const EXPERIENCES: Experience[] = [
 
 export const PROJECTS: Project[] = [
   {
+  title: "ShiftSync – Multi-Location Restaurant Staff Scheduling",
+  image: "https://plus.unsplash.com/premium_photo-1705310031361-01787e099f9d?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+  description: "Built a smart staff scheduling platform that solves the chaos of managing shifts across multiple restaurant locations where spreadsheets, missed double-bookings, surprise overtime costs, and swap requests lost in text threads were draining manager time and blowing labor budgets. ShiftSync centralizes the entire scheduling operation into one unified dashboard: automatic conflict detection catches double-bookings before they go live, real-time overtime tracking prevents budget overruns, certification expiry reminders eliminate compliance gaps, and a structured swap approval workflow replaces back-and-forth messaging. By replacing fragmented manual processes with intelligent automation, the platform gives restaurant managers full operational visibility, reduces scheduling errors to near zero, and frees up hours every week that were previously spent firefighting directly improving staff reliability, labor cost control, and day-to-day operational efficiency across all locations.",
+  technologies: ["TypeScript", "React", "Next.js", "Tailwind CSS", "Prisma", "PostgreSQL"],
+  link: "https://shift-sync-lime.vercel.app/"
+},
+  {
+  title: "PesaVision – AI-Powered M-Pesa Business Analytics",
+  image: "https://plus.unsplash.com/premium_photo-1672997189763-7002561b5e29?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+  description: "Built an AI-powered financial analytics platform that solves the problem of Kenyan SMEs flying blind on their own finances. Most are stuck with raw M-Pesa PDFs and no clear picture of income, expenses, or customer patterns. Business owners were spending hours manually reviewing statements or paying accountants for basic insights. PesaVision eliminates that friction entirely: upload an M-Pesa statement and get an instant business intelligence dashboard with cash flow trends, top customers by revenue, AI-generated recommendations, a business health score, and KRA-ready exports for tax filing. By turning unstructured transaction data into actionable insights, the platform empowers Kenyan entrepreneurs to make confident financial decisions, reduce tax compliance overhead, and identify growth opportunities all without needing an accountant.",
+  technologies: ["TypeScript", "React", "Next.js", "Tailwind CSS", "Prisma", "PostgreSQL", "AI/LLM"],
+  link: "https://pesavision.vercel.app/"
+},
+  {
   title: "Subscription Monitoring & Financial Visibility App",
   image: "https://images.unsplash.com/photo-1762330469789-cab18158504f?auto=format&fit=crop&q=80&w=1600",
-  description: "Built a subscription monitoring app that solves the problem of forgotten renewals, surprise charges, and fragmented financial visibility. The app helps busy professionals track all their subscriptions in one place — showing costs, renewal dates, and category-level spending. It eliminates mental overhead, prevents unexpected service interruptions, and exposes silent money leaks. By centralizing recurring expenses, users gain clarity, spot waste, and make confident decisions about what to keep, cut, or consolidate.",
+  description: "Built a subscription monitoring app that solves the problem of forgotten renewals, surprise charges, and fragmented financial visibility. The app helps busy professionals track all their subscriptions in one place showing costs, renewal dates, and category-level spending. It eliminates mental overhead, prevents unexpected service interruptions, and exposes silent money leaks. By centralizing recurring expenses, users gain clarity, spot waste, and make confident decisions about what to keep, cut, or consolidate.",
   technologies: ["Typescript", "React", "Nextjs", "Tailwind CSS", "Prisma", "Postgres"],
   link: "https://mysubscriptionmonitor.vercel.app/"
 }
@@ -80,24 +94,9 @@ export const PROJECTS: Project[] = [
   
   ],
   link: "https://kplc-token-checker.vercel.app/"
-},
+}
 
-  {
-    title: "Internet Banking System",
-    image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&q=80&w=1600",
-    description: "Was part of a team that engineered a secure enterprise-grade internet banking frontend for a corporate bank, prioritizing data integrity and access control. Reduced authentication failures by 55%, delivered intuitive transaction visibility, and enabled admins to manage operations efficiently, solving critical security and usability pain points in digital banking.",
-    technologies: ["Next.js", "Shadcn", "React", "Tailwind", "Node.js"],
-    link: "https://github.com/TwinCity-1/Internet-Banking-Frontend/"
-  },
-  
-    {
-  title: "Miro - Real-Time Messaging App",
-  image: "https://images.unsplash.com/photo-1516235328748-f58ef03d0aad?auto=format&fit=crop&q=80&w=1600",
-  description: "Created a cross-platform real-time messaging app with Flutter and Firebase, achieving instant message delivery. Cut synchronization delays to near-zero, implemented secure authentication, and provided a scalable chat experience that handles thousands of concurrent updates reliably.",
-  technologies: ["Flutter", "Firebase", "Firebase Auth", "Firebase Storage"],
-  link: "https://github.com/TwinCity-1/MIRO-Social-App"
-},
-
+ 
   
  
 
