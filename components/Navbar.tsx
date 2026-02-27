@@ -26,7 +26,7 @@ const Navbar: React.FC = () => {
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       transition={{ duration: 1.5, ease: [0.19, 1, 0.22, 1] }}
-      className="fixed top-0 left-0 w-full z-50 px-8 py-12 xl:px-24 pointer-events-none"
+      className="fixed top-0 left-0 right-0 z-50 px-6 py-6 md:px-8 md:py-12 xl:px-24 pointer-events-none overflow-hidden"
     >
       <div className="flex justify-between items-baseline max-w-[1920px] mx-auto">
         {/* Logo */}
@@ -59,9 +59,21 @@ const Navbar: React.FC = () => {
         <div className="md:hidden pointer-events-auto">
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="text-[10px] uppercase tracking-[0.4em] font-black border-b-2 border-[#ff4d00] pb-1"
+            className="flex flex-col items-center justify-center w-12 h-12 -mr-2 rounded-lg hover:bg-zinc-100/50 transition-colors duration-300"
+            aria-label={isOpen ? 'Close menu' : 'Open menu'}
+            aria-expanded={isOpen}
           >
-            {isOpen ? 'Close' : 'Menu'}
+            <div className="relative w-6 h-5 flex flex-col justify-between">
+              <span
+                className={`block w-full h-0.5 bg-zinc-900 transition-all duration-300 origin-center ${isOpen ? 'rotate-45 translate-y-[9px]' : ''}`}
+              />
+              <span
+                className={`block w-full h-0.5 bg-zinc-900 transition-all duration-300 ${isOpen ? 'opacity-0 scale-0' : ''}`}
+              />
+              <span
+                className={`block w-full h-0.5 bg-zinc-900 transition-all duration-300 origin-center ${isOpen ? '-rotate-45 -translate-y-[9px]' : ''}`}
+              />
+            </div>
           </button>
         </div>
       </div>
@@ -72,18 +84,21 @@ const Navbar: React.FC = () => {
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: -20 }}
-          className="absolute top-full left-0 w-full bg-[#fcfaf7] shadow-2xl md:hidden pointer-events-auto"
+          className="fixed inset-0 top-[80px] bg-[#fcfaf7]/98 backdrop-blur-lg md:hidden pointer-events-auto z-40 overflow-y-auto"
         >
-          <div className="flex flex-col items-center py-12 space-y-8 px-8">
-            {links.map((link) => (
-              <a
+          <div className="flex flex-col items-center justify-center min-h-[calc(100vh-80px)] py-12 space-y-8 px-8">
+            {links.map((link, idx) => (
+              <motion.a
                 key={link.name}
                 href={link.href}
                 onClick={(e) => handleScroll(e, link.href)}
-                className="text-2xl font-black uppercase tracking-tighter text-zinc-900 hover:text-[#ff4d00] transition-colors"
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: idx * 0.1 }}
+                className="text-4xl font-black uppercase tracking-tighter text-zinc-900 hover:text-[#ff4d00] transition-colors"
               >
                 {link.name}
-              </a>
+              </motion.a>
             ))}
           </div>
         </motion.div>

@@ -85,45 +85,44 @@ const Hero: React.FC = () => {
   }, []);
 
   return (
-    <section 
+    <section
       id="home"
       ref={containerRef}
-      className="relative min-h-[110vh] flex flex-col justify-center overflow-hidden pt-40 pb-20 bg-gradient-to-br from-[#fcfaf7] via-[#f9f7f2] to-[#f2f0eb]"
+      className="relative min-h-[110vh] flex flex-col justify-center overflow-hidden pt-32 md:pt-40 pb-20 bg-gradient-to-br from-[#fcfaf7] via-[#f9f7f2] to-[#f2f0eb]"
     >
       {/* Decorative gradient mesh layers */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
-        {/* NEW: Top Right Corner Glow */}
-        <div className="corner-glow absolute -top-[15%] -right-[10%] w-[60vw] h-[60vw] max-w-[1000px] max-h-[1000px] bg-[#ff4d00]/15 rounded-full blur-[160px] mix-blend-multiply z-0"></div>
+        {/* Top Right Corner Glow - Adjusted for mobile */}
+        <div className="corner-glow absolute -top-[15%] -right-[20%] md:-right-[10%] w-[80vw] h-[80vw] md:w-[60vw] md:h-[60vw] max-w-[1000px] max-h-[1000px] bg-[#ff4d00]/15 rounded-full blur-[160px] mix-blend-multiply z-0"></div>
         
         <div className="absolute -top-[20%] -left-[10%] w-[70%] h-[70%] bg-[#ff4d00]/5 rounded-full blur-[120px] mix-blend-multiply animate-pulse"></div>
-        <div className="absolute top-[40%] -right-[5%] w-[50%] h-[50%] bg-[#ff4d00]/5 rounded-full blur-[100px] mix-blend-multiply"></div>
+        <div className="absolute top-[40%] -right-[10%] md:-right-[5%] w-[60%] h-[60%] md:w-[50%] md:h-[50%] bg-[#ff4d00]/5 rounded-full blur-[100px] mix-blend-multiply"></div>
       </div>
 
-      <div className="swiss-grid relative z-10">
-        <div className="col-span-12">
-          <h1 className="text-[14vw] lg:text-[15vw] font-black leading-[0.7] tracking-tighter uppercase text-zinc-900">
+      <div className="swiss-grid relative z-10 px-4 md:px-0">
+        <div className="col-span-12 overflow-hidden">
+          <h1 className="text-[13vw] md:text-[14vw] lg:text-[15vw] font-black leading-[0.75] md:leading-[0.7] tracking-tighter uppercase text-zinc-900">
             <div className="hero-line block overflow-hidden py-1">Alex. N</div>
-            {/* <div className="hero-line block overflow-hidden py-1">Njoroge</div> */}
-            <div className="hero-line block text-[#ff4d00] overflow-hidden py-2">Software</div>
-            <div className="hero-line block text-[#ff4d00] overflow-hidden py-2"> Engineer</div>
+            <div className="hero-line block text-[#ff4d00] overflow-hidden py-1 md:py-2">Software</div>
+            <div className="hero-line block text-[#ff4d00] overflow-hidden py-1 md:py-2">Engineer</div>
           </h1>
         </div>
         
-        <div className="col-span-12 lg:col-span-7 lg:col-start-6 mt-16 md:mt-24">
-          <div ref={subtextRef} className="space-y-12">
-            <p className="text-xl md:text-3xl font-light leading-relaxed text-zinc-600 max-w-2xl border-l-[12px] border-[#ff4d00] pl-10">
+        <div className="col-span-12 lg:col-span-7 lg:col-start-6 mt-12 md:mt-24">
+          <div ref={subtextRef} className="space-y-8 md:space-y-12">
+            <p className="text-lg md:text-3xl font-light leading-relaxed text-zinc-600 max-w-2xl border-l-[6px] md:border-l-[12px] border-[#ff4d00] pl-6 md:pl-10">
               {HERO_CONTENT}
             </p>
-            <div className="flex items-center gap-6 text-[11px] font-black uppercase tracking-[0.5em] text-zinc-400">
-              <span className="w-24 h-[2px] bg-[#ff4d00]"></span>
+            <div className="flex items-center gap-4 md:gap-6 text-[10px] md:text-[11px] font-black uppercase tracking-[0.3em] md:tracking-[0.5em] text-zinc-400">
+              <span className="w-16 md:w-24 h-[2px] bg-[#ff4d00]"></span>
               Crafting Digital Excellence
             </div>
           </div>
         </div>
       </div>
 
-      <div className="hero-bg-accent absolute top-[15%] right-[-10%] -z-10 opacity-20 pointer-events-none">
-          <div className="w-[800px] h-[800px] bg-gradient-to-tr from-[#ff4d00] to-orange-300 rounded-full blur-[200px]"></div>
+      <div className="hero-bg-accent absolute top-[15%] right-[-20%] md:right-[-10%] -z-10 opacity-20 pointer-events-none overflow-hidden">
+          <div className="w-[400px] h-[400px] md:w-[800px] md:h-[800px] bg-gradient-to-tr from-[#ff4d00] to-orange-300 rounded-full blur-[200px]"></div>
       </div>
     </section>
   );

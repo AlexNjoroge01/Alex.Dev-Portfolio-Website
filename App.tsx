@@ -62,13 +62,13 @@ const App: React.FC = () => {
         <Hero />
         {/* <About /> */}
 
-        <section id="work" className="py-32 md:py-48 px-8 xl:px-24">
+        <section id="work" className="py-24 md:py-48 px-4 md:px-8 xl:px-24">
           <div className="swiss-grid mb-32">
             <div className="col-span-12 lg:col-span-2">
               <h2 className="text-[10px] font-black uppercase tracking-[0.5em] text-[#ff4d00]">02 / Portfolio</h2>
             </div>
             <div className="col-span-12 lg:col-span-10">
-              <h2 className="text-7xl md:text-9xl font-black uppercase tracking-tighter leading-[0.8] text-zinc-900">
+              <h2 className="text-5xl sm:text-7xl md:text-9xl font-black uppercase tracking-tighter leading-[0.85] md:leading-[0.8] text-zinc-900">
                 Published <br />
                 <span
                   className="!opacity-100 block"
