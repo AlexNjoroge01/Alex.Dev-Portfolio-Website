@@ -1,7 +1,7 @@
 
 import { Project, Experience, ContactInfo, WritingPost } from './types';
 
-export const HERO_CONTENT = `I build production ready systems with Typescript, Next.js, React, Nodejs, and Bun.`;
+export const HERO_CONTENT = `I build production ready systems with TypeScript, Next.js, Node.js, AI SDK, Groq, and OpenRouter. I specialize in Software systems, AI agents, chatbots, and intelligent automation workflows that solve real business problems.`;
 
 export const ABOUT_TEXT = `I build resilient, end-to-end systems that scale under real pressure. `;
 
@@ -47,11 +47,11 @@ export const EXPERIENCES: Experience[] = [
 
 export const PROJECTS: Project[] = [
   {
-  title: "ShiftSync – Multi-Location Restaurant Staff Scheduling",
-  image: "https://plus.unsplash.com/premium_photo-1705310031361-01787e099f9d?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-  description: "Built a smart staff scheduling platform that solves the chaos of managing shifts across multiple restaurant locations where spreadsheets, missed double-bookings, surprise overtime costs, and swap requests lost in text threads were draining manager time and blowing labor budgets. ShiftSync centralizes the entire scheduling operation into one unified dashboard: automatic conflict detection catches double-bookings before they go live, real-time overtime tracking prevents budget overruns, certification expiry reminders eliminate compliance gaps, and a structured swap approval workflow replaces back-and-forth messaging. By replacing fragmented manual processes with intelligent automation, the platform gives restaurant managers full operational visibility, reduces scheduling errors to near zero, and frees up hours every week that were previously spent firefighting directly improving staff reliability, labor cost control, and day-to-day operational efficiency across all locations.",
-  technologies: ["TypeScript", "React", "Next.js", "Tailwind CSS", "Prisma", "PostgreSQL"],
-  link: "https://shift-sync-lime.vercel.app/"
+  title: "Lucy – An AI Powered Marketing Agent for Busy Professionals",
+  image: "https://plus.unsplash.com/premium_photo-1725985758331-e1b46919d8cf?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+  description: "Built an autonomous AI marketing agent that eliminates the daily grind of content creation for busy founders, marketers, and agencies where hours lost to brainstorming, inconsistent brand messaging across platforms, and the constant pressure to stay active on social media were draining productivity and stalling growth. Lucy automates the entire content workflow: daily AI-generated posts tailored to each brand's unique voice, a multi-platform content calendar covering Twitter, LinkedIn, and Instagram, data-driven weekly analytics to optimize strategy, and a structured approval pipeline that keeps teams in control without slowing them down. By replacing manual content creation with intelligent automation, Lucy saves users 10+ hours every week, maintains consistent brand messaging across all channels, and delivers measurable results. Active users report up to 30% growth in social media engagement giving marketing teams and solo founders the capacity to focus on strategy and growth instead of daily execution.",
+  technologies: ["TypeScript", "AI SDK", "Groq", "Ollama", "Next.js", "Tailwind CSS", "Prisma", "PostgreSQL"],
+  link: "https://lucyaimarketing.vercel.app/"
 },
   {
   title: "PesaVision – AI-Powered M-Pesa Business Analytics",
@@ -60,6 +60,14 @@ export const PROJECTS: Project[] = [
   technologies: ["TypeScript", "React", "Next.js", "Tailwind CSS", "Prisma", "PostgreSQL", "AI/LLM"],
   link: "https://pesavision.vercel.app/"
 },
+  {
+  title: "ShiftSync – Multi-Location Restaurant Staff Scheduling",
+  image: "https://plus.unsplash.com/premium_photo-1705310031361-01787e099f9d?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+  description: "Built a smart staff scheduling platform that solves the chaos of managing shifts across multiple restaurant locations where spreadsheets, missed double-bookings, surprise overtime costs, and swap requests lost in text threads were draining manager time and blowing labor budgets. ShiftSync centralizes the entire scheduling operation into one unified dashboard: automatic conflict detection catches double-bookings before they go live, real-time overtime tracking prevents budget overruns, certification expiry reminders eliminate compliance gaps, and a structured swap approval workflow replaces back-and-forth messaging. By replacing fragmented manual processes with intelligent automation, the platform gives restaurant managers full operational visibility, reduces scheduling errors to near zero, and frees up hours every week that were previously spent firefighting directly improving staff reliability, labor cost control, and day-to-day operational efficiency across all locations.",
+  technologies: ["TypeScript", "React", "Next.js", "Tailwind CSS", "Prisma", "PostgreSQL"],
+  link: "https://shift-sync-lime.vercel.app/"
+},
+
   {
   title: "Subscription Monitoring & Financial Visibility App",
   image: "https://images.unsplash.com/photo-1762330469789-cab18158504f?auto=format&fit=crop&q=80&w=1600",
