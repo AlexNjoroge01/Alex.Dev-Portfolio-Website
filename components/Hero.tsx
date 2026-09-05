@@ -117,9 +117,9 @@ const Hero: React.FC = () => {
             <p className="text-lg md:text-3xl font-light leading-relaxed text-zinc-600 max-w-2xl border-l-[6px] md:border-l-[12px] border-[#ff4d00] pl-6 md:pl-10">
               {HERO_CONTENT}
             </p>
-            <div className="flex items-center gap-4 md:gap-6 text-[10px] md:text-[11px] font-black uppercase tracking-[0.3em] md:tracking-[0.5em] text-zinc-400">
+            <div className="flex items-center gap-4 md:gap-6 text-[10px] md:text-[14px] font-black uppercase tracking-[0.3em] md:tracking-[0.5em] text-zinc-900">
               <span className="w-16 md:w-24 h-[2px] bg-[#ff4d00]"></span>
-              Crafting Digital Excellence
+              Leader, Solution Architect, and Engineer
             </div>
           </div>
         </div>

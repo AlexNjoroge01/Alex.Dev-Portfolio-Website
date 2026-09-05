@@ -38,7 +38,7 @@ const Contact: React.FC = () => {
               <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 md:gap-8">
                 <div className="space-y-3 md:space-y-4 max-w-full overflow-hidden">
                   <span className="text-[10px] font-black uppercase tracking-[0.5em] text-[#ff4d00]">Direct Channel</span>
-                  <h3 className="text-lg sm:text-xl md:text-2xl lg:text-4xl font-black tracking-tighter uppercase group-hover:translate-x-2 transition-transform duration-700 break-all lg:break-normal">
+                  <h3 className="text-lg sm:text-xl md:text-2xl lg:text-3xl font-black tracking-tighter uppercase group-hover:translate-x-2 transition-transform duration-700 break-all lg:break-normal">
                     {CONTACT.email.split('@')[0]}<span className="text-zinc-700">@</span>{CONTACT.email.split('@')[1]}
                   </h3>
                 </div>
@@ -58,7 +58,7 @@ const Contact: React.FC = () => {
               <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 md:gap-8">
                 <div className="space-y-3 md:space-y-4">
                   <span className="text-[10px] font-black uppercase tracking-[0.5em] text-zinc-500">Secure Line</span>
-                  <h3 className="text-lg md:text-3xl lg:text-4xl font-black tracking-tighter uppercase text-zinc-300 group-hover:text-white transition-colors">
+                  <h3 className="text-lg md:text-3xl lg:text-3xl font-black tracking-tighter uppercase text-zinc-300 group-hover:text-white transition-colors">
                     {CONTACT.phoneNo}
                   </h3>
                 </div>
@@ -76,7 +76,7 @@ const Contact: React.FC = () => {
               <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 md:gap-8">
                 <div className="space-y-3 md:space-y-4">
                   <span className="text-[10px] font-black uppercase tracking-[0.5em] text-zinc-500">Global Presence</span>
-                  <h3 className="text-lg md:text-3xl lg:text-4xl font-black tracking-tighter uppercase text-zinc-300 group-hover:text-[#ff4d00] transition-colors">
+                  <h3 className="text-lg md:text-3xl lg:text-3xl font-black tracking-tighter uppercase text-zinc-300 group-hover:text-[#ff4d00] transition-colors">
                     {CONTACT.address}
                   </h3>
                 </div>

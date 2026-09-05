@@ -1,14 +1,21 @@
 
 import { Project, Experience, ContactInfo, WritingPost } from './types';
 
-export const HERO_CONTENT = `I build production ready systems with TypeScript, Next.js, Node.js, AI SDK, Groq, and OpenRouter. I specialize in Software systems, AI agents, chatbots, and intelligent automation workflows that solve real business problems.`;
+export const HERO_CONTENT = `I build production ready systems with TypeScript, Next.js, Express.js, AI SDK, and OpenRouter. I specialize in Software systems, AI agents, chatbots, and intelligent automation workflows that solve real business problems.`;
 
 export const ABOUT_TEXT = `I build resilient, end-to-end systems that scale under real pressure. `;
 
 export const EXPERIENCES: Experience[] = [
   {
-    year: "Feb 2025 - December  31st 2025",
-    role: "Frontend Engineer",
+    year: "Mar 2026 – August 2026",
+    role: "Head of Technology and Engineering",
+    company: "GoIP Limited- Kilimani",
+    description: `I lead system architecture and technical strategy, aligning engineering decisions with business goals while driving agile delivery across teams. I oversee code quality, database migration safety, CI/CD and DevOps infrastructure, and performance optimization to ensure reliable, maintainable systems and faster, higher-quality releases.`,
+    technologies: [ "Next.js", "TypeScript", "Tailwind CSS", "Express.js", "Postgres", "REST API"]
+  },
+  {
+    year: "March 2025 - December  31st 2025",
+    role: "Lead Frontend Engineer",
     company: "E&M Technology House - Tatu City",
     description: `Engineered dynamic, responsive web applications for finance and banking clients, delivering 40% faster load times through performance optimizations and modern UI/UX practices. Integrated secure REST APIs, reduced integration bugs by ~35%, and collaborated cross-functionally to ship scalable solutions that improved user satisfaction and transaction completion rates.`,
     technologies: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Redux", "REST API"]
@@ -16,14 +23,14 @@ export const EXPERIENCES: Experience[] = [
   
   {
     year: "Jan 2024 - Dec 2024",
-    role: "Frontend Engineer",
+    role: "Full Stack Engineer",
     company: "Technology Associates Limited",
     description: `Revamped and maintained the company’s official website, implementing SEO best practices that boosted organic traffic by ~50% and improved page speed scores by 30+. Streamlined content updates (blogs, media, copy), cutting deployment time for new content from days to hours.`,
     technologies: ["HTML", "CSS", "React", "Javascript", "SEO"]
   },
     {
     year: "Jun 2023 - Aug 2023",
-    role: "Frontend and Apprentice Backend Developer (Contract)",
+    role: "Fullstack Engineer (Contract)",
     company: "Pyraus Group (Remote)",
     description: `Built scalable features in Elixir/Phoenix, designed and optimized relational PostgreSQL databases that reduced query response times by ~45%. Eliminated data inconsistency pain points across application modules, enabling faster feature delivery in an Agile environment.`,
     technologies: ["Elixir", "Phoenix", "PostgreSQL", "Git", "Agile Development"]
@@ -76,13 +83,9 @@ export const PROJECTS: Project[] = [
   link: "https://mysubscriptionmonitor.vercel.app/"
 }
 ,
-   {
-    title: "Business Suite for SMEs",
-    image: "https://plus.unsplash.com/premium_photo-1682146923556-45bd37c96264?auto=format&fit=crop&q=80&w=1600",
-    description: "Built a full-stack business management suite (e-commerce storefront, CMS, inventory, fleet tracking, and POS) that reduced operational overhead by ~50% for small-to-medium retailers. Enabled real-time stock updates, streamlined order fulfillment, and cut manual reconciliation time from hours to minutes.",
-    technologies: ["Typescript", "React", "Nextjs", "Tailwind CSS, tRPC, Prisma, Postgres"],
-    link: "https://dukafiy.com"
-  },
+  
+ { title: "AssetTrack – QR-Powered Asset Tracking & Recovery", image: "https://images.unsplash.com/photo-1625217527288-93919c99650a?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=80&w=3000", description: "Built a QR-powered asset tracking and recovery platform that helps organizations prevent equipment loss, locate misplaced assets, and identify the people using them when assets go missing. Each physical asset is assigned a unique QR code that can be scanned from a mobile device, automatically capturing GPS coordinates, scan time, user identity, and device information. A centralized dashboard provides a live map of asset locations alongside asset registers, scan histories, status tracking, QR generation, filtering, and detailed audit trails. The system turns fragmented asset management into a location-aware accountability platform, making it faster to determine where an asset was last seen, who was using it, and when it was recorded, while supporting 30-second dashboard updates and significantly reducing the manual effort required to track and recover company equipment.", technologies: ["TypeScript", "React", "Next.js", "Tailwind CSS", "Prisma", "PostgreSQL"], link: "https://atlaslabsassettracker.vercel.app/" },
+
    {
     title: "My Developer Jobs",
     image: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&q=80&w=1600",
@@ -90,6 +93,21 @@ export const PROJECTS: Project[] = [
     technologies: ["React", "Tailwind CSS", "Vercel Serverless Functions", "Upstash Redis"],
     link: "https://react-jobs-board-beta.vercel.app/"
   },
+  {
+title: "Deepspace Atlas – Immersive Digital Space Museum",
+image: "https://images.unsplash.com/photo-1462332420958-a05d1e002413?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=80&w=3000",
+description: "Built a cinematic digital space museum designed to make exploring the universe feel like an experience rather than browsing a website. Deepspace Atlas organizes the cosmos into immersive museum wings covering planets, stars, black holes, galaxies, nebulae, space exploration, moons, and exoplanets, with each exhibit presented through full-screen imagery, rich scientific content, interactive statistics, galleries, and related discoveries. The experience combines scroll-driven storytelling, parallax imagery, animated transitions, interactive starfields, floating facts, exhibit tracking, responsive galleries, themed badges, skeleton loading states, graceful error handling, and cinematic micro-interactions to create a polished, museum-like journey through space.",
+technologies: ["TypeScript", "React", "Next.js", "Tailwind CSS", "Prisma", "PostgreSQL"],
+link: "https://deepspace-atlas.vercel.app/"
+},
+ {
+    title: "Business Suite for SMEs",
+    image: "https://plus.unsplash.com/premium_photo-1682146923556-45bd37c96264?auto=format&fit=crop&q=80&w=1600",
+    description: "Built a full-stack business management suite (e-commerce storefront, CMS, inventory, fleet tracking, and POS) that reduced operational overhead by ~50% for small-to-medium retailers. Enabled real-time stock updates, streamlined order fulfillment, and cut manual reconciliation time from hours to minutes.",
+    technologies: ["Typescript", "React", "Nextjs", "Tailwind CSS, tRPC, Prisma, Postgres"],
+    link: "https://dukafiy.com"
+  },
+
   {
   title: "KPLC Token Checker",
   image: "https://images.unsplash.com/photo-1597502310092-31cdaa35b46d?auto=format&fit=crop&q=80&w=1600",
