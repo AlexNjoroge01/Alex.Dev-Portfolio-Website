@@ -27,32 +27,44 @@ const ProjectCard: React.FC<Props> = ({ project, index }) => {
         
         {/* IMAGE SECTION - Massive presence */}
         <div className={`col-span-12 lg:col-span-9 ${!isEven ? 'lg:order-2' : ''}`}>
-          <a 
-            href={project.link} 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            className="block relative aspect-[16/10] md:aspect-[21/9] overflow-hidden bg-zinc-200 shadow-2xl group-hover:shadow-[0_80px_120px_rgba(255,77,0,0.25)] transition-all duration-1000 rounded-sm"
-          >
-            <motion.div style={{ scale }} className="w-full h-full">
-              <motion.img 
-                style={{ y }}
-                src={project.image} 
-                alt={project.title}
-                className="absolute inset-0 w-full h-[160%] object-cover grayscale brightness-75 group-hover:grayscale-0 group-hover:brightness-100 transition-all duration-1000"
+          {project.video ? (
+            <div className="relative aspect-[16/10] md:aspect-[21/9] overflow-hidden bg-zinc-900 shadow-2xl group-hover:shadow-[0_80px_120px_rgba(255,77,0,0.25)] transition-all duration-1000 rounded-sm">
+              <video
+                src={project.video}
+                controls
+                playsInline
+                preload="metadata"
+                className="absolute inset-0 w-full h-full object-cover"
               />
-            </motion.div>
-            
-            {/* Minimalist Overlay */}
-            <div className="absolute inset-0 bg-[#ff4d00]/5 opacity-40 group-hover:opacity-0 transition-opacity duration-1000"></div>
-            
-            {/* Attention-grabbing Center Indicator */}
-            <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-700">
-               <div className="w-32 h-32 md:w-36 md:h-36 rounded-full bg-[#ff4d00] text-white flex flex-col items-center justify-center scale-0 group-hover:scale-100 transition-all duration-700 delay-100 shadow-2xl">
-                  <ArrowUpRight size={48} className="group-hover:rotate-45 transition-transform duration-500" />
-                  <span className="text-[10px] font-black uppercase tracking-[0.4em] mt-2">View Project</span>
-               </div>
             </div>
-          </a>
+          ) : (
+            <a
+              href={project.link}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block relative aspect-[16/10] md:aspect-[21/9] overflow-hidden bg-zinc-200 shadow-2xl group-hover:shadow-[0_80px_120px_rgba(255,77,0,0.25)] transition-all duration-1000 rounded-sm"
+            >
+              <motion.div style={{ scale }} className="w-full h-full">
+                <motion.img
+                  style={{ y }}
+                  src={project.image}
+                  alt={project.title}
+                  className="absolute inset-0 w-full h-[160%] object-cover grayscale brightness-75 group-hover:grayscale-0 group-hover:brightness-100 transition-all duration-1000"
+                />
+              </motion.div>
+
+              {/* Minimalist Overlay */}
+              <div className="absolute inset-0 bg-[#ff4d00]/5 opacity-40 group-hover:opacity-0 transition-opacity duration-1000"></div>
+
+              {/* Attention-grabbing Center Indicator */}
+              <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-700">
+                 <div className="w-32 h-32 md:w-36 md:h-36 rounded-full bg-[#ff4d00] text-white flex flex-col items-center justify-center scale-0 group-hover:scale-100 transition-all duration-700 delay-100 shadow-2xl">
+                    <ArrowUpRight size={48} className="group-hover:rotate-45 transition-transform duration-500" />
+                    <span className="text-[10px] font-black uppercase tracking-[0.4em] mt-2">View Project</span>
+                 </div>
+              </div>
+            </a>
+          )}
 
           {/* DESCRIPTION MOVED BELOW THE IMAGE */}
           <div className="mt-12 px-4 md:px-8 xl:px-12">

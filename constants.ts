@@ -9,14 +9,14 @@ export const EXPERIENCES: Experience[] = [
   {
     year: "Mar 2026 – August 2026",
     role: "Head of Technology and Engineering",
-    company: "GoIP Limited- Kilimani",
+    company: "GoIP Limited - San Jose, California - Remote",
     description: `I lead system architecture and technical strategy, aligning engineering decisions with business goals while driving agile delivery across teams. I oversee code quality, database migration safety, CI/CD and DevOps infrastructure, and performance optimization to ensure reliable, maintainable systems and faster, higher-quality releases.`,
     technologies: [ "Next.js", "TypeScript", "Tailwind CSS", "Express.js", "Postgres", "REST API"]
   },
   {
     year: "March 2025 - December  31st 2025",
     role: "Lead Frontend Engineer",
-    company: "E&M Technology House - Tatu City",
+    company: "E&M Technology House - Remote Contract",
     description: `Engineered dynamic, responsive web applications for finance and banking clients, delivering 40% faster load times through performance optimizations and modern UI/UX practices. Integrated secure REST APIs, reduced integration bugs by ~35%, and collaborated cross-functionally to ship scalable solutions that improved user satisfaction and transaction completion rates.`,
     technologies: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Redux", "REST API"]
   },
@@ -53,6 +53,14 @@ export const EXPERIENCES: Experience[] = [
 ];
 
 export const PROJECTS: Project[] = [
+  {
+  title: "Voice-Controlled POS & Inventory System",
+  image: "",
+  video: "/videos/pos-system-walkthrough.mp4",
+  description: "Built a point-of-sale system reimagined around voice, not screens or buttons. Powered by ElevenLabs conversational AI, users simply talk to the system to pull up dashboard analytics, add products to inventory, process sales, and take M-Pesa payments — no manual navigation required. This hands-free approach speeds up service during busy hours, lowers the learning curve for new staff, and reduces input errors from manual entry. By turning routine POS actions into natural conversation, the system makes running a business faster, more accessible, and less dependent on technical know-how.",
+  technologies: ["Typescript", "React", "Nextjs", "Tailwind CSS", "Prisma", "Postgres", "ElevenLabs Conversational AI"],
+  link: "https://baselinepos.vercel.app/"
+},
   {
   title: "Lucy – An AI Powered Marketing Agent for Busy Professionals",
   image: "https://plus.unsplash.com/premium_photo-1725985758331-e1b46919d8cf?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",

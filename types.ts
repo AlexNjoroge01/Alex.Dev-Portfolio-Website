@@ -2,6 +2,7 @@
 export interface Project {
   title: string;
   image: string;
+  video?: string;
   description: string;
   technologies: string[];
   link: string;
