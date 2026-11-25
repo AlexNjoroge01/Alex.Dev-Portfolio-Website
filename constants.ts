@@ -1,7 +1,7 @@
 
 import { Project, Experience, ContactInfo, WritingPost } from './types';
 
-export const HERO_CONTENT = `I build production ready systems with TypeScript, Next.js, Express.js, AI SDK, and OpenRouter. I specialize in Software systems, AI agents, chatbots, and intelligent automation workflows that solve real business problems.`;
+export const HERO_CONTENT = `I build production ready systems with TypeScript, Next.js, Express.js, Python, LangChain, vLLM, and Ollama. I specialize in Software systems, AI agents, chatbots, and intelligent automation workflows that solve real business problems.`;
 
 export const ABOUT_TEXT = `I build resilient, end-to-end systems that scale under real pressure. `;
 
@@ -53,8 +53,52 @@ export const EXPERIENCES: Experience[] = [
 ];
 
 export const PROJECTS: Project[] = [
+  
+{
+  title: "Kenyan Conversational AI Engine",
+  image: "/conversationalengine.png",
+  
+  description: "Built an experimental conversational AI system designed for Kenyan English, Kiswahili and code-switching. Combines self-hosted Qwen3.5-4B for language generation, Sauti V2 for speech synthesis and Whisper for speech-to-text. Engineered a distributed inference architecture with dedicated GPU workloads, FastAPI model-serving endpoints and a TypeScript API orchestration layer.",
+  technologies: [
+    "TypeScript",
+    "Next.js",
+    "Express.js",
+    "Bun",
+    "Python",
+    "FastAPI",
+    "PyTorch",
+    "CUDA",
+    "Qwen3.5-4B",
+    "Sauti V2",
+    "Whisper",
+    "PostgreSQL"
+  ],
+  link: "https://kenyanconversationalaiengine.vercel.app/"
+},
+
+{
+  title: "Sheria Bot - RAG Legal AI Assistant",
+  image: "/Sheriabot.png",
+  
+  description: "Built an AI-powered legal research assistant that helps Kenyans ask questions in plain language and receive answers grounded in Kenyan legislation. Implements a RAG pipeline using document ingestion, Gemini embeddings and PostgreSQL with pgvector for semantic retrieval, alongside Groq-powered answer generation with structured outputs and legal source citations. Includes authentication, streaming responses and an admin dashboard for managing legal documents.",
+  technologies: [
+    "TypeScript",
+    "Next.js 16",
+    "React",
+    "Tailwind CSS",
+    "PostgreSQL",
+    "pgvector",
+    "Gemini Embeddings",
+    "Groq",
+    "RAG",
+    "Zod"
+  ],
+  link: "https://github.com/AlexNjoroge01/Sheria-Bot"
+},
+
+
   {
-  title: "Voice-Controlled POS & Inventory System",
+  title: "AI Voice-Controlled POS & Inventory System",
   image: "",
   video: "/videos/pos-system-walkthrough.mp4",
   description: "Built a point-of-sale system reimagined around voice, not screens or buttons. Powered by ElevenLabs conversational AI, users simply talk to the system to pull up dashboard analytics, add products to inventory, process sales, and take M-Pesa payments — no manual navigation required. This hands-free approach speeds up service during busy hours, lowers the learning curve for new staff, and reduces input errors from manual entry. By turning routine POS actions into natural conversation, the system makes running a business faster, more accessible, and less dependent on technical know-how.",
@@ -109,29 +153,14 @@ technologies: ["TypeScript", "React", "Next.js", "Tailwind CSS", "Prisma", "Post
 link: "https://deepspace-atlas.vercel.app/"
 },
  {
-    title: "Business Suite for SMEs",
+    title: "Ecommerce Plaform for SMEs",
     image: "https://plus.unsplash.com/premium_photo-1682146923556-45bd37c96264?auto=format&fit=crop&q=80&w=1600",
     description: "Built a full-stack business management suite (e-commerce storefront, CMS, inventory, fleet tracking, and POS) that reduced operational overhead by ~50% for small-to-medium retailers. Enabled real-time stock updates, streamlined order fulfillment, and cut manual reconciliation time from hours to minutes.",
     technologies: ["Typescript", "React", "Nextjs", "Tailwind CSS, tRPC, Prisma, Postgres"],
     link: "https://dukafiy.com"
   },
 
-  {
-  title: "KPLC Token Checker",
-  image: "https://images.unsplash.com/photo-1597502310092-31cdaa35b46d?auto=format&fit=crop&q=80&w=1600",
-  description: "Built a real-world utility web application with Next.js (App Router) that helps Kenyan households and small businesses understand their KPLC prepaid electricity spending. The app allows users to instantly retrieve and visualize token purchase history, clearly showing amounts paid, units received, and transaction details that are often difficult to track or interpret from standard receipts. To handle the unreliable nature of external infrastructure APIs, I implemented retry logic with exponential backoff, enabling the app to automatically recover from transient server failures and fail gracefully when necessary. By turning raw electricity transaction data into clear, exportable insights (PDF reports), this project improves transparency, record-keeping, and trust in everyday infrastructure systems while demonstrating production-grade frontend resilience without relying on a backend or database.",
-  technologies: [
-    "Next.js (App Router)",
-    "React",
-    "TypeScript",
-    "Tailwind CSS",
-  
-  ],
-  link: "https://kplc-token-checker.vercel.app/"
-}
-
- 
-  
+   
  
 
 ];
