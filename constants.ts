@@ -56,13 +56,13 @@ export const PROJECTS: Project[] = [
    {
   title:"Simple Forms - Beautiful forms, ready in minutes.",
   image: "/simpleforms.png",
-  description: "Start blank or from a Kenyan template, share by link or QR code, and export every response to CSV. +254 phones, KES amounts and all 47 counties built in.",
+  description: "Start blank or from a Kenyan template, share by link or QR code, and export every response to CSV. +254 phones, KES amounts and all 47 counties built in. Share forms to customers, clients, friends and family to collect feedback and information. Can be used by businesses, churches, event planners, and hosts.",
   technologies: ["TypeScript"," Next.js", "Tailwind CSS", "Drizzle", "PostgreSQL"],
   link: "https://simpleformske.vercel.app/"
 },
   
 {
-  title: "Kenyan Conversational AI Engine",
+  title: "Kenyan Conversation AI Engine",
   image: "/conversationalengine.png",
   
   description: "Built an experimental conversational AI system designed for Kenyan English, Kiswahili and code-switching. Combines self-hosted Qwen3.5-4B for language generation, Sauti V2 for speech synthesis and Whisper for speech-to-text. Engineered a distributed inference architecture with dedicated GPU workloads, FastAPI model-serving endpoints and a TypeScript API orchestration layer.",

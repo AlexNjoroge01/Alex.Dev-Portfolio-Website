@@ -11,6 +11,8 @@ interface Props {
 const ProjectCard: React.FC<Props> = ({ project, index }) => {
   const containerRef = useRef<HTMLDivElement>(null);
   const isEven = index % 2 === 0;
+  // Screenshots served from /public should be shown in full, not cropped by the parallax cover treatment
+  const isLocalImage = !!project.image && project.image.startsWith('/');
   
   const { scrollYProgress } = useScroll({
     target: containerRef,
@@ -44,12 +46,16 @@ const ProjectCard: React.FC<Props> = ({ project, index }) => {
               rel="noopener noreferrer"
               className="block relative aspect-[16/10] md:aspect-[21/9] overflow-hidden bg-zinc-200 shadow-2xl group-hover:shadow-[0_80px_120px_rgba(255,77,0,0.25)] transition-all duration-1000 rounded-sm"
             >
-              <motion.div style={{ scale }} className="w-full h-full">
+              <motion.div style={isLocalImage ? undefined : { scale }} className="w-full h-full">
                 <motion.img
-                  style={{ y }}
+                  style={isLocalImage ? undefined : { y }}
                   src={project.image}
                   alt={project.title}
-                  className="absolute inset-0 w-full h-[160%] object-cover grayscale brightness-75 group-hover:grayscale-0 group-hover:brightness-100 transition-all duration-1000"
+                  className={`absolute inset-0 w-full grayscale brightness-75 group-hover:grayscale-0 group-hover:brightness-100 transition-all duration-1000 ${
+                    isLocalImage
+                      ? 'h-full object-contain p-2 md:p-4'
+                      : 'h-[160%] object-cover'
+                  }`}
                 />
               </motion.div>
 
