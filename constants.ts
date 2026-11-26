@@ -53,6 +53,13 @@ export const EXPERIENCES: Experience[] = [
 ];
 
 export const PROJECTS: Project[] = [
+   {
+  title:"Simple Forms - Beautiful forms, ready in minutes.",
+  image: "/simpleforms.png",
+  description: "Start blank or from a Kenyan template, share by link or QR code, and export every response to CSV. +254 phones, KES amounts and all 47 counties built in.",
+  technologies: ["TypeScript"," Next.js", "Tailwind CSS", "Drizzle", "PostgreSQL"],
+  link: "https://simpleformske.vercel.app/"
+},
   
 {
   title: "Kenyan Conversational AI Engine",
